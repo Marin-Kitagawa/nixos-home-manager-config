@@ -5,10 +5,10 @@
         "homepage": null,
         "owner": "Marin-Kitagawa",
         "repo": "AstroNvim",
-        "rev": "ade3a21fea5cb6e93cea61cf911e91129114bafb",
-        "sha256": "00lmy7s0lgvcf3jmlngh17wnsazzbnsj4gdsdr9w5msfpqc2qjlw",
+        "rev": "a882758189520e83b713b015cd25c2d872aba927",
+        "sha256": "1yabb6a1xa88f6mzz03fc9jp434sc0wv4srvc5damx98dqx0qcjp",
         "type": "tarball",
-        "url": "https://github.com/Marin-Kitagawa/AstroNvim/archive/ade3a21fea5cb6e93cea61cf911e91129114bafb.tar.gz",
+        "url": "https://github.com/Marin-Kitagawa/AstroNvim/archive/a882758189520e83b713b015cd25c2d872aba927.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "nixpkgs": {

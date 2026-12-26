@@ -12,13 +12,6 @@
       wrap = false;
       termguicolors = true;
       scrolloff = 8;
-
-      shell = "${pkgs.powershell}/bin/pwsh";
-      shellcmdflag = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command [Console]::InputEncoding=[Console]::OutputEncoding=[System.Text.Encoding]::UTF8;";
-      shellredir = "2>&1 | Out-File -Encoding UTF8 %s; exit $LastExitCode";
-      shellpipe = "2>&1 | Out-File -Encoding UTF8 %s; exit $LastExitCode";
-      shellquote = "";
-      shellxquote = "";
     };
 
     # -- Clipboard --
