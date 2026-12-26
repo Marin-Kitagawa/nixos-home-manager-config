@@ -7,7 +7,7 @@
 in {
   xdg.configFile = {
     nvim = {
-      onChange = "nvim --headless -c 'if exists(\":LuaCacheClear\") | :LuaCacheClear' +quitall";
+      onChange = "${pkgs.neovim}/bin/nvim --headless -c 'if exists(\":LuaCacheClear\") | :LuaCacheClear' +quitall";
       source = sources.AstroNvim;
     };
   };
