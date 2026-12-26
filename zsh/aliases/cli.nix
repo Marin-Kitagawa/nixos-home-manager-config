@@ -1,7 +1,7 @@
 {
   programs.zsh.shellAliases = {
-    btop = "btop --utf-force";
-    cp = "xcp";
+    btop = "btop --force-utf";
+    cp = "gumcp";
     df = "df -h";
     egrep = "egrep --color=auto";
     ex = "extract";

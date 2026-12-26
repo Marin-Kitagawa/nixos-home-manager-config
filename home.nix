@@ -3,7 +3,8 @@
   pkgs,
   inputs,
   ...
-}: {
+}:
+{
   imports = [
     #./atuin.nix
     ./direnv.nix
@@ -12,7 +13,7 @@
     ./neovim.nix
     # ./ghostty.nix
     #./nixvim.nix
-    ./vscode.nix
+    # ./vscode.nix
     ./wezterm.nix
     #./zen-browser.nix
     ./zoxide.nix
@@ -52,6 +53,17 @@
     #   echo "Hello, ${config.home.username}!"
     # '')
   ];
+
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications = {
+      "text/html" = "brave-browser.desktop";
+      "x-scheme-handler/http" = "brave-browser.desktop";
+      "x-scheme-handler/https" = "brave-browser.desktop";
+      "x-scheme-handler/about" = "brave-browser.desktop";
+      "x-scheme-handler/unknown" = "brave-browser.desktop";
+    };
+  };
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
   # plain files is through 'home.file'.

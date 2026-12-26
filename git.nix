@@ -22,21 +22,29 @@
       credential.helper = "libsecret";
 
       #git-delta configuration
-      core = {pager = "delta";};
-      interactive = {diffFilter = "delta --color-only";};
+      core = {
+        pager = "delta";
+      };
+      interactive = {
+        diffFilter = "delta --color-only";
+      };
       delta = {
         navigate = true;
         side-by-side = true;
         line-numbers = true;
         true-color = "always";
       };
-      merge = {conflictstyle = "diff3";};
-      diff = {colorMoved = "default";};
+      merge = {
+        conflictstyle = "diff3";
+      };
+      diff = {
+        colorMoved = "default";
+      };
     };
     includes = [
       {
         path = "~/.gitconfig-work";
-        condition = "hasconfig:remote.*.url:git@github.com:q-rounds/**";
+        condition = "gitdir:~/Work/";
       }
     ];
   };

@@ -5,10 +5,10 @@
         "homepage": null,
         "owner": "Marin-Kitagawa",
         "repo": "AstroNvim",
-        "rev": "2a0bdb84b6a74add8c1889f958f37a37f1d1d3f1",
-        "sha256": "1b6lkaw8v8vrb0c6nx4dnpd475yw3xxvc8dfd13s17zb0mgka2f9",
+        "rev": "ade3a21fea5cb6e93cea61cf911e91129114bafb",
+        "sha256": "00lmy7s0lgvcf3jmlngh17wnsazzbnsj4gdsdr9w5msfpqc2qjlw",
         "type": "tarball",
-        "url": "https://github.com/Marin-Kitagawa/AstroNvim/archive/2a0bdb84b6a74add8c1889f958f37a37f1d1d3f1.tar.gz",
+        "url": "https://github.com/Marin-Kitagawa/AstroNvim/archive/ade3a21fea5cb6e93cea61cf911e91129114bafb.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "nixpkgs": {
@@ -17,10 +17,10 @@
         "homepage": null,
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a82ccc39b39b621151d6732718e3e250109076fa",
-        "sha256": "1664s8ffaa3hcvz4d4hwca2l6xl25j8dvzxwmd2ckcskcncq1zc1",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+        "sha256": "1rd6jj80i3n88mh6yrvaah60yx3pb0sf9bbd7sp7gnq0i4axgfys",
         "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/a82ccc39b39b621151d6732718e3e250109076fa.tar.gz",
+        "url": "https://github.com/NixOS/nixpkgs/archive/cdaea047fcab9e534ffff5011e32872ec500665d.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "zshCalcPlugin": {
@@ -41,10 +41,10 @@
         "homepage": "",
         "owner": "jirutka",
         "repo": "zsh-shift-select",
-        "rev": "da460999b7d31aef0f0a82a3e749d70edf6f2ef9",
-        "sha256": "1xzyr3jbmfn0f5agackv83j2isfqdii09li8v7nkyd90qmlkqh3s",
+        "rev": "3f45aaf63dbcb9819f1cc19cb1143c86a2ca98a7",
+        "sha256": "1k0fcm6bgwpsvmdlfs41l63vc3m0fljgmlbnsfdvv5qr6cl74wqq",
         "type": "tarball",
-        "url": "https://github.com/jirutka/zsh-shift-select/archive/da460999b7d31aef0f0a82a3e749d70edf6f2ef9.tar.gz",
+        "url": "https://github.com/jirutka/zsh-shift-select/archive/3f45aaf63dbcb9819f1cc19cb1143c86a2ca98a7.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     }
 }
